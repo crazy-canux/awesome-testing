@@ -235,6 +235,7 @@ IOS and Android application test.
 ## Misc
 
 * [free software testing books](https://github.com/ligurio/free-software-testing-books/blob/master/free-software-testing-books.md)
+* [QA-ace ISTQB glossary](https://qa-ace.com/en/glossary) - Free reference for software testing terminology across multiple ISTQB certifications.
 
 ***
 
